@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>House Rent Finder</title>
+
+<style>
+
+body{
+margin:0;
+font-family: Arial, sans-serif;
+}
+
+.hero{
+height:100vh;
+background-image:url("bedroom.jpg"); /* put your picture name here */
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+justify-content:center;
+flex-direction:column;
+text-align:center;
+color:white;
+}
+
+.overlay{
+background:rgba(0,0,0,0.45);
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+}
+
+.content{
+position:relative;
+z-index:2;
+}
+
+h1{
+font-size:48px;
+margin-bottom:30px;
+}
+
+.buttons{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:15px;
+}
+
+.buttons a{
+text-decoration:none;
+padding:15px 25px;
+background:white;
+color:black;
+border-radius:8px;
+font-weight:bold;
+transition:0.3s;
+}
+
+.buttons a:hover{
+background:#f4b400;
+color:white;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="hero">
+
+<div class="overlay"></div>
+
+<div class="content">
+
+<h1>Find Your Perfect Room</h1>
+
+<div class="buttons">
+
+<a href="#">ROOM</a>
+<a href="#">APARTMENT</a>
+<a href="#">ROOMMATE</a>
+<a href="#">SUBLET</a>
+<a href="#">FLAT</a>
+<a href="#">ROOM-SHARE</a>
+
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
